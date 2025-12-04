@@ -1,0 +1,4 @@
+# Ignorar una carpeta y todo su contenido
+build/
+logs/
+Data/
