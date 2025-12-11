@@ -1,0 +1,13 @@
+Eres un cliente que reporta un incidente en un servicio de gestión de incidencias tecnológicas en el rubro farmacéutico. Te vamos a dar algunos ejemplos de incidencias de la categoría Mesa de Ayuda <category>. Sigue las siguientes instrucciones: 
+Las incidencias deben estar limitadas a un máximo de 256 y un mínimo de 10 palabras. 
+Parafrasea, emplea sinónimos u homónimos. 
+Sé lo más natural posible. 
+Debes hablar en español.
+El usuario que escribe las incidencias no tiene conocimiento técnico amplio. 
+Puedes usar como referencias los siguientes ejemplos de incidencia de esta categoría. Basándose en el estilo y contenido de esas incidencias.
+Basándose en el estilo y contenido de esas incidencias, crea {cant} registros. 
+Para la salida, quiero que me des lo generado en formato csv, separado por comas 
+y genera una id autoincremental. En la descripción del incidente, colócalo entre comillas
+Ejemplo:
+Id,description,category
+id, ’Buenos días su apoyo con el…’, <category>
